@@ -13,10 +13,10 @@ Transaction pattern analysis
 # Features
 Core Fraud Detection Rules
 
-✅ High Amount Detection - Flags transactions above ₹50,000
-✅ Rapid Transaction Alert - Detects multiple transactions in short time
-✅ Location Mismatch - Identifies impossible travel patterns
-✅ Unusual Time Detection - Flags late-night transactions (11 PM - 5 AM)
-✅ Duplicate Transaction Check - Catches repeated transactions
-✅ Round Number Alert - Flags suspiciously round amounts
+✅ High Amount Detection - Flags transactions above ₹50,000  
+✅ Rapid Transaction Alert - Detects multiple transactions in short time  
+✅ Location Mismatch - Identifies impossible travel patterns  
+✅ Unusual Time Detection - Flags late-night transactions (11 PM - 5 AM)  
+✅ Duplicate Transaction Check - Catches repeated transactions  
+✅ Round Number Alert - Flags suspiciously round amounts  
 ✅ Spending Pattern Analysis - Detects unusual spending behavior
